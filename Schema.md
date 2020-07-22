@@ -5,16 +5,12 @@
 | **Column Name** | **Data Type** | **Details** |
 |:---------------:|:-------------:|:--------:|
 | `id` | integer | not null, primary key |
-| `username` | string | not null, indexed, unique |
-| `email` | string | not null, indexed, unique |
+| `username` | string | not null, index, unique |
+| `email` | string | not null, index, unique |
 | `password_digest` | string | not null |
-| `session_token` | string | not null, indexed, unique |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
-
-* index on `username, unique: true`
-* index on `email, unique: true`
-* index on `session_token, unique: true`
+| `session_token` | string | not null, index, unique |
+| `created_at` | timestamps | not null |
+| `updated_at` | timestamps | not null |
 
 ## `videos`
 
@@ -22,25 +18,36 @@
 |:---------------:|:-------------:|:--------:|
 | `id` | integer | not null, primary key |
 | `title` | string | not null, indexed|
-| `uploader_id` | integer | not null, indexed, foreign key |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
+| `uploader_id` | integer | not null, index, foreign key |
+| `created_at` | timestamps | not null |
+| `updated_at` | timestamps | not null |
 
 * `uploader_id` references `users`
-* index on `uploader_id`
-* index on `title`
 
 ## `likes`
 
 | **Column Name** | **Data Type** | **Details** |
 |:---------------:|:-------------:|:--------:|
 | `id` | integer | not null, primary key |
-| `user_id` | integer | not null, indexed, foreign key |
-| `video_id` | integer | not null, indexed, foreign key |
-| `created_at` | datetime | not null |
-| `updated_at` | datetime | not null |
+| `user_id` | integer | not null, index, foreign key |
+| `video_id` | integer | not null, index, foreign key |
+| `created_at` | timestamps | not null |
+| `updated_at` | timestamps | not null |
 
 * `user_id` references `users`
 * `video_id` references `videos`
 * index on `[:user_id, :video_id], unique: true`
 
+## `comments`
+
+| **Column Name** | **Data Type** | **Details** |
+|:---------------:|:-------------:|:--------:|
+| `id` | integer | not null, primary key |
+| `body` | string | not null|
+| `author_id` | integer | not null, index, foreign key |
+| `video_id` | integer | not null, index, foreign key |
+| `created_at` | timestamps | not null |
+| `updated_at` | timestamps | not null |
+
+* `author_id` references `users`
+* `video_id` references `videos`
