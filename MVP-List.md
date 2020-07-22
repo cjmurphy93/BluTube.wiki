@@ -23,9 +23,9 @@ BluTube is a clone of YouTube. On the site, users can search and watch uploaded 
 * Each comment will be able to show the author next to them
 * When logged in, a user can leave comments below the video if the want to
 
-**6. Searching Videos (08/05/2020, 1 day)**
-* A user can type a name in the search bar to find videos with that name, or similar
+**6. Searching Videos (08/05/2020, 2 days)**
+* A user can type a video title in the search bar to find videos with that title, or a similar one
 * A page of results will be shown
 
-**7. Production README (08/06/2020, 0.5 days)**
+**7. Production README (08/07/2020, 0.5 days)**
 
