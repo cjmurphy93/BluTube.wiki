@@ -18,6 +18,7 @@
 |:---------------:|:-------------:|:--------:|
 | `id` | integer | not null, primary key |
 | `title` | string | not null, indexed|
+| `description` | string | not null |
 | `uploader_id` | integer | not null, index, foreign key |
 | `created_at` | timestamps | not null |
 | `updated_at` | timestamps | not null |
