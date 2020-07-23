@@ -30,7 +30,7 @@
 | **Column Name** | **Data Type** | **Details** |
 |:---------------:|:-------------:|:--------:|
 | `id` | integer | not null, primary key |
-| 'dislike' | boolean | not null |
+| `dislike` | boolean | not null |
 | `liker_id` | integer | not null, index, foreign key |
 | `video_id` | integer | not null, index, foreign key |
 | `created_at` | timestamps | not null |
