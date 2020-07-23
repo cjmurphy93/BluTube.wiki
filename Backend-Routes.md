@@ -18,3 +18,9 @@
 * `POST /api/videos` - Create video
 * `PATCH /api/videos/:video_id` - Edit video
 * `DELETE /api/videos/:video_id` - Delete video
+
+**`comments`** - need some clarification
+* `GET /api/comments` - Get all comments for video (specified by params)
+* `POST /api/comments` - Create a comment
+* `PATCH /api/comments/:comment_id` - Edit a comment
+* `DELET /api/comments/:comment_id` - Delete a comment
