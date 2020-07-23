@@ -9,7 +9,7 @@
           creatorId: 24,
           likerIds: [12],
           dislikerIds: [24],
-          commenterIds: [12, 24]
+          commentIds: [5, 6]
         },
         2: {
           id: 2,
@@ -18,7 +18,7 @@
           creatorId: 12,
           likerIds: [12, 24],
           dislikerIds: [],
-          commenterIds: [12]
+          commentIds: [7]
         }
       },
       users: {
@@ -28,7 +28,7 @@
           createdVideos: [2],
           likedVideos: [1, 2],
           dislikedVideos: [],
-          commentedVideos: [1, 2]   
+          commentsLeft: [5, 7]   
         },
         24: {
           id: 24,
@@ -36,16 +36,36 @@
           createdVideos: [1],
           likedVideos: [2],
           dislikedVideos: [1],
-          commentedVideos: [1]   
+          commentsLeft: [6]   
         }
     },
+    comments: {
+      5: {
+        id: 5,
+        videoId: 1,
+        body: "Never Gonna Make You Cry",
+        commenterId: 12
+      },
+      6: {
+        id: 6,
+        videoId: 1,
+        body: "CHARLIE!",
+        commenterId: 24
+      },
+      7: {
+        id: 7,
+        videoId: 2,
+        body: "Never Gonna Run Around and Desert You",
+        commenterId: 12
+      }
+    }
    },
    ui: {
      loading: true/false
    },
    errors: {
      login: ["Incorrect username/password combination"],
-     UploadVideoForm: ["Video title cannot be blank"]
+     videoUploadForm: ["Video title cannot be blank"]
    },
    session: {currentUserId: 24 }
 }
