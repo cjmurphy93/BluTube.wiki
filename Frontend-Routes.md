@@ -11,10 +11,12 @@
 ## Routes
 * `/`
     * `VideosIndex`
+        * `VideoIndexItem`
 
 * `/users/:userId`
     * `ProfileComponent`
     * `VideosIndex`
+        * `VideoIndexItem`
 
 * `/signin`
     * SessionForm
