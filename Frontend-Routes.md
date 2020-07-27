@@ -23,10 +23,10 @@
     * SessionForm
 
 * `/users/:userId/newVideo`
-    * VideoForm
+    * `VideoForm`
 
 * `/users/:userId/editVideo`
-    * `videoForm`
+    * `VideoForm`
 
 * `/videos/:videoId`
     * `VideoShow`
