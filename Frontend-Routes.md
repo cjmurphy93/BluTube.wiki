@@ -5,26 +5,31 @@
 * Root
     * App
         * NavBar
-        * Main Component
+        * `Main Component`
         * Footer
 
-## Routes -unsure
+## Routes
 * `/`
-    * `videosIndex`
+    * `VideosIndex`
 
-* `/users/:user_id` (/videos?)
-    * `videosIndex`
-    * `profile`
+* `/users/:userId`
+    * `ProfileComponent`
+    * `VideosIndex`
 
 * `/signin`
-    * sessionForm
+    * SessionForm
 
 * `/signup`
-    * sessionForm
+    * SessionForm
 
-* `/users/:user_id/new_video` ???
-    * videoForm
+* `/users/:userId/newVideo`
+    * VideoForm
 
-* `/videos/:video_id`
-    * video?
+* `/users/:userId/editVideo`
+    * `videoForm`
+
+* `/videos/:videoId`
+    * `VideoShow`
+    * `CommentsIndex`
+
 
