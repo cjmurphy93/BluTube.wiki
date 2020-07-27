@@ -9,8 +9,8 @@
 | `email` | string | not null, index, unique |
 | `password_digest` | string | not null |
 | `session_token` | string | not null, index, unique |
-| `created_at` | timestamps | not null |
-| `updated_at` | timestamps | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 ## `videos`
 
@@ -20,8 +20,8 @@
 | `title` | string | not null, indexed|
 | `description` | string | not null |
 | `creator_id` | integer | not null, index, foreign key |
-| `created_at` | timestamps | not null |
-| `updated_at` | timestamps | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 * `creator_id` references `users`
 
@@ -33,8 +33,8 @@
 | `dislike` | boolean | not null |
 | `liker_id` | integer | not null, index, foreign key |
 | `video_id` | integer | not null, index, foreign key |
-| `created_at` | timestamps | not null |
-| `updated_at` | timestamps | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 * `liker_id` references `users`
 * `video_id` references `videos`
@@ -48,8 +48,8 @@
 | `body` | string | not null|
 | `author_id` | integer | not null, index, foreign key |
 | `video_id` | integer | not null, index, foreign key |
-| `created_at` | timestamps | not null |
-| `updated_at` | timestamps | not null |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
 
 * `author_id` references `users`
 * `video_id` references `videos`
