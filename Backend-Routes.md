@@ -19,13 +19,13 @@
 * `PATCH /api/videos/:video_id` - Edit video
 * `DELETE /api/videos/:video_id` - Delete video
 
-**`comments`** - need some clarification
-* `GET /api/comments` - Get all comments for video (specified by params)
-* `POST /api/comments` - Create a comment for video (specified by params)
-* `PATCH /api/comments/:comment_id` - Edit a comment
-* `DELET /api/comments/:comment_id` - Delete a comment
+**`comments`**
+* `GET /api/videos/:video_id/comments` - Get all comments for video (specified by params)
+* `POST /api/videos/:video_id/comments` - Create a comment for video (specified by params)
+* `PATCH /api/videos/:video_id/comments/:comment_id` - Edit a comment
+* `DELET /api/videos/:video_id/comments/:comment_id` - Delete a comment
 
 
-**`likes`** -also need some clarification
+**`likes`**
 * `POST /api/videos/:video_id/likes` - Likes or dislikes a video (specified in params)
 * `DELETE /api/videos/:video_id/likes` - Unlikes or un-dislikes a video (specified in params)
