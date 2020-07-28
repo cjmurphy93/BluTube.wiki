@@ -21,9 +21,9 @@
 
 **`comments`**
 * `GET /api/videos/:video_id/comments` - Get all comments for video (specified by params)
-* `POST /api/videos/:video_id/comments` - Create a comment for video (specified by params)
-* `PATCH /api/videos/:video_id/comments/:comment_id` - Edit a comment
-* `DELET /api/videos/:video_id/comments/:comment_id` - Delete a comment
+* `POST /api/comments` - Create a comment for video (specified by params)
+* `PATCH /api/comments/:comment_id` - Edit a comment
+* `DELET /api/somments/:comment_id` - Delete a comment
 
 
 **`likes`**
